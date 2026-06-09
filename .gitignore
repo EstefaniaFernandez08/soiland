@@ -1,0 +1,26 @@
+# Ignore virtual environment folders
+er_env/
+venv/
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore config and credentials files
+config.ini
+*.log
+
+# Ignore environment and dependency files
+.env
+*.env
+
+er_env/
+venv/
+__pycache__/
+er_env/
+.DS_Store
+er_env/
+.DS_Store
